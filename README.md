@@ -1,3 +1,5 @@
+
+
 bootstrap-select-toggleizer [![Analytics](https://ga-beacon.appspot.com/UA-46596533-2/bootstrap-select-toggleizer/readme)](https://github.com/igrigorik/ga-beacon) [![Bitdeli Badge](https://d2weczhvl823v0.cloudfront.net/kconarro14/bootstrap-select-toggleizer/trend.png)](https://bitdeli.com/free "Bitdeli Badge")
 ===========================
 
@@ -29,7 +31,7 @@ $('.select-toggleizer').toggleize();
 ```javascript
 $('.select-toggleizer').toggleize({
   buttonClass: '', // additional classes for buttons
-  buttonWidth: 'auto', // explicitly set button width (px or %)
+  buttonWidth: 'auto', // 'auto', 'smart', or explicitly set button width (px or %)
   hideSelect: true, // hide original <select> element
   includeEmptyValues: false, // remove empty <option> elements before toggleize
   onToggleClick: null, // click callback handler, e.g. function(data) { console.log('toggle-click callback', data) }
